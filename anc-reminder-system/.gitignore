@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+anc_reminders.db
+logs/*.log
+reports/generated/*.xlsx
+reports/generated/*.pdf
+credentials/*.json
+.pytest_cache/
